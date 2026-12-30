@@ -3,7 +3,7 @@ layout: default
 title: Research
 ---
 
-The SCAMs@bristol research group is principally a *method-development* group, working at the interface of chemistry, physics, and applied mathematics.
+The SCAMs@bristol research group is principally a *method-development* group, working to improve molecular simulation and establish neutron scattering as a validation of molecular simulation; this work brings together chemistry, physics, and applied mathematics.
 Currently, our work is focused on two (interlocking) areas:
 
 ## Validating Simulations
@@ -24,7 +24,7 @@ The aim is for neutron scattering to act as a quantitative benchmark: deciding w
 
 <center>
   <picture>
-    <img src="/assets/img/lost-in-translation-toc.png" width="50%" alt="A benzene molecule with arrows indicating its spinning, tumbling, and translational motion, each linked to a histogram of the corresponding diffusion coefficient obtained from neutron scattering.">
+    <img src="/assets/img/lost-in-translation-toc.png" width="80%" alt="A benzene molecule with arrows indicating its spinning, tumbling, and translational motion, each linked to a histogram of the corresponding diffusion coefficient obtained from neutron scattering.">
   </picture><br>
   <small>
     Separating the translational and rotational motion of benzene with simulation-informed analysis of neutron scattering.
