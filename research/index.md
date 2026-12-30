@@ -10,9 +10,9 @@ Currently, our work is focused on two (interlocking) areas:
 
 Neutron scattering is an excellent tool for studying the structure and dynamics of molecular systems.
 Neutrons are sensitive to the positions and motions of atoms, including light elements such as hydrogen, and probe length-scales from ångströms to nanometres and time-scales from femtoseconds to nanoseconds.
-These are the same length- and time-scales accessible to molecular dynamics simulation, and the scattering can be calculated directly from a simulated trajectory, by Fourier transforming the correlated time series of atomic positions.
-To make sure that the uncertainty in the simulation is carried through this calculation, we have developed [numerical and analytical strategies to propagate correlated uncertainties through the discrete Fourier transform](http://arxiv.org/abs/2611.12359), available in the [fourierror](https://github.com/scams-research/fourierror) package.
+These are the same length- and time-scales accessible to molecular dynamics simulation.
 This makes neutron scattering ideally suited to testing simulations, which are only as good as the force field that drives them, whether that is a classical potential model or a machine-learned force field trained on quantum-chemical data.
+The scattering can be calculated directly from a simulated trajectory by Fourier transforming the correlated time series of atomic positions, and we have developed [numerical and analytical strategies to propagate correlated uncertainties through the discrete Fourier transform](http://arxiv.org/abs/2611.12359), available in the [fourierror](https://github.com/scams-research/fourierror) package, so that the uncertainty in the simulation is carried through this calculation.
 
 However, turning this into a rigorous test is far from straightforward.
 The comparison is affected by instrument resolution, data reduction, and, in particular, the analytical model used to interpret the experimental data. 
