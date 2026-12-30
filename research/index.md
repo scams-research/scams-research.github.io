@@ -21,6 +21,17 @@ We develop methodologies that allow simulation and experiment to be compared dir
 For example, we have shown that [using simulation to inform the Bayesian analysis of quasi-elastic neutron scattering](https://doi.org/10.1021/acs.jpclett.6c01399) recovers information about molecular motion that is lost with traditional fitting.
 The aim is for neutron scattering to act as a quantitative benchmark: deciding whether a given force field, classical or machine-learned, reproduces the true structure and dynamics of a system, and guiding the development of better ones.
 
+<center>
+  <picture>
+    <img src="/assets/img/lost-in-translation-toc.png" width="50%" alt="A benzene molecule with arrows indicating its spinning, tumbling, and translational motion, each linked to a histogram of the corresponding diffusion coefficient obtained from neutron scattering.">
+  </picture><br>
+  <small>
+    Separating the translational and rotational motion of benzene with simulation-informed analysis of neutron scattering.
+    <br>
+    <br>
+  </small>
+</center>
+
 ## Analysing Simulations
 
 A molecular simulation produces an enormous amount of data, but extracting a physical observable, and an honest estimate of its uncertainty, from that data requires careful analysis.
