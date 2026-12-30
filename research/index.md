@@ -32,10 +32,10 @@ The aim is for neutron scattering to become a quantitative benchmark for force f
 A molecular simulation produces an enormous amount of data, but extracting a physical observable, and an honest estimate of its uncertainty, from that data requires careful analysis.
 Many common analysis protocols are either statistically inefficient or quietly introduce errors, and we draw on ideas from maths and statistics, such as Bayesian regression, model selection, and directional statistics, to improve them.
 
-For example, one of the most common quantities extracted from a simulation is the diffusion coefficient, and we developed a physics-informed statistical model for the mean-squared displacement that gives near-optimal estimates of the diffusion coefficient, with accurate uncertainties, from a single simulation.[^3]
-This approach is implemented in the open-source package [kinisi](https://github.com/bjmorgan/kinisi),[^4] and we have since shown that the uncertainty depends on the analysis protocol, not just the simulation data.[^5]
-Analysing the motion of molecules, rather than atoms, raises a more fundamental problem: in a periodic simulation cell, even computing the centre of mass of a molecule is surprisingly subtle, so we have compared approaches to this problem, including those based on the intrinsic mean from directional statistics, to establish how it can be done accurately.[^6]
-Together, this work underpins our efforts to validate simulations, as a comparison with experiment is only meaningful if the uncertainty on the simulated quantity is known.
+For example, we developed a physics-informed statistical model for the mean-squared displacement that gives near-optimal estimates of the diffusion coefficient, with accurate uncertainties, from a single simulation,[^3] implemented in the open-source package [kinisi](https://github.com/bjmorgan/kinisi).[^4]
+We have since shown that this uncertainty depends on the analysis protocol, not just the simulation data.[^5]
+For molecules, even computing the centre of mass in a periodic simulation cell is surprisingly subtle, and we have compared approaches, including the intrinsic mean from directional statistics, to establish how it can be done accurately.[^6]
+Together, this work underpins our validation of simulations, as a comparison with experiment is only meaningful if the uncertainty on the simulated quantity is known.
 
 <center>
   <picture>
