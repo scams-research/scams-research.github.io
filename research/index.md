@@ -13,7 +13,8 @@ This makes it ideally suited to testing the force fields that drive simulations,
 The scattering can be calculated directly from a simulated trajectory by a Fourier transform, and we have developed methods to propagate the uncertainty in the simulation through this calculation,[^1] available in the [fourierror](https://github.com/scams-research/fourierror) package.
 
 However, a rigorous comparison is complicated by instrument resolution, data reduction, and, in particular, the simplified analytical models conventionally used to interpret the data, which can hide the very differences we want to find.
-We develop methodologies that compare simulation and experiment directly and quantitatively; for example, using simulation to inform the Bayesian analysis of quasi-elastic neutron scattering recovers information about molecular motion that is lost with traditional fitting.[^2]
+We develop methodologies that compare simulation and experiment directly and quantitatively.
+For example, we have shown that using simulation to inform the Bayesian analysis of quasi-elastic neutron scattering recovers information about molecular motion that is lost with traditional fitting.[^2]
 The aim is for neutron scattering to become a quantitative benchmark for force fields, and a guide to developing better ones.
 
 <center>
