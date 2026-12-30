@@ -21,17 +21,6 @@ We develop methodologies that allow simulation and experiment to be compared dir
 For example, we have shown that [using simulation to inform the Bayesian analysis of quasi-elastic neutron scattering](https://doi.org/10.1021/acs.jpclett.6c01399) recovers information about molecular motion that is lost with traditional fitting.
 The aim is for neutron scattering to act as a quantitative benchmark: deciding whether a given force field, classical or machine-learned, reproduces the true structure and dynamics of a system, and guiding the development of better ones.
 
-<center>
-  <picture>
-    <img src="/assets/img/qens.png" width="80%" alt="A two-panel comic. The first panel shows quasi-elastic neutron scattering data and says 'QENS is an excellent tool to probe diffusion...'. The second panel shows the equations for the intermediate scattering function and the mean-squared displacement and says '...and the mathematics to calculate QENS from simulation are familiar.'">
-  </picture><br>
-  <small>
-    Neutron scattering and simulation share the same underlying mathematics.
-    <br>
-    <br>
-  </small>
-</center>
-
 ## Analysing Simulations
 
 A molecular simulation produces an enormous amount of data, but extracting a physical observable, and an honest estimate of its uncertainty, from that data requires careful analysis.
