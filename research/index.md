@@ -10,7 +10,8 @@ Currently, our work is focused on two (interlocking) areas:
 
 Neutron scattering is an excellent tool for studying the structure and dynamics of molecular systems.
 Neutrons are sensitive to the positions and motions of atoms, including light elements such as hydrogen, and probe length-scales from ångströms to nanometres and time-scales from femtoseconds to nanoseconds.
-These are the same length- and time-scales accessible to molecular dynamics simulation, and the scattering can be calculated directly from a simulated trajectory.
+These are the same length- and time-scales accessible to molecular dynamics simulation, and the scattering can be calculated directly from a simulated trajectory, by Fourier transforming the correlated time series of atomic positions.
+To make sure that the uncertainty in the simulation is carried through this calculation, we have developed [numerical and analytical strategies to propagate correlated uncertainties through the discrete Fourier transform](http://arxiv.org/abs/2611.12359), available in the [fourierror](https://github.com/scams-research/fourierror) package.
 This makes neutron scattering ideally suited to testing simulations, which are only as good as the force field that drives them, whether that is a classical potential model or a machine-learned force field trained on quantum-chemical data.
 
 However, turning this into a rigorous test is far from straightforward.
@@ -40,7 +41,6 @@ Many common analysis protocols are either statistically inefficient or quietly i
 For example, one of the most common quantities extracted from a simulation is the diffusion coefficient, and we developed a [physics-informed statistical model](https://doi.org/10.1021/acs.jctc.4c01249) for the mean-squared displacement that gives near-optimal estimates of the diffusion coefficient, with accurate uncertainties, from a single simulation.
 This approach is implemented in the open-source package [kinisi](https://github.com/bjmorgan/kinisi), and we have since shown that the [uncertainty depends on the analysis protocol, not just the simulation data](https://doi.org/10.1016/j.ssi.2026.117249).
 Analysing the motion of molecules, rather than atoms, raises a more fundamental problem: in a periodic simulation cell, even computing the centre of mass of a molecule is surprisingly subtle, so we have [compared approaches to this problem](https://doi.org/10.1063/5.0260928), including those based on the intrinsic mean from directional statistics, to establish how it can be done accurately.
-Many of the quantities that are compared with experiment, such as scattering functions and spectra, are obtained by Fourier transforming a correlated time series, and most recently we have developed [numerical and analytical strategies to propagate correlated uncertainties through the discrete Fourier transform](http://arxiv.org/abs/2611.12359), available in the [fourierror](https://github.com/scams-research/fourierror) package.
 Together, this work underpins our efforts to validate simulations, as a comparison with experiment is only meaningful if the uncertainty on the simulated quantity is known.
 
 <center>
