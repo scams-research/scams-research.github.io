@@ -8,8 +8,11 @@ Currently, our work is focused on two (interlocking) areas:
 
 ## Validating Simulations
 
-Molecular dynamics simulations are only as good as the force field that drives them, whether that is a classical potential model or a machine-learned force field trained on quantum-chemical data.
-Neutron scattering is uniquely well suited to testing these models: neutrons probe the same length- and time-scales as a simulation, and the scattering can be calculated directly from a simulated trajectory.
+Neutron scattering is an excellent tool for studying the structure and dynamics of molecular systems.
+Neutrons are sensitive to the positions and motions of atoms, including light elements such as hydrogen, and probe length-scales from ångströms to nanometres and time-scales from femtoseconds to nanoseconds.
+These are the same length- and time-scales accessible to molecular dynamics simulation, and the scattering can be calculated directly from a simulated trajectory.
+This makes neutron scattering ideally suited to testing simulations, which are only as good as the force field that drives them, whether that is a classical potential model or a machine-learned force field trained on quantum-chemical data.
+
 However, turning this into a rigorous test is far from straightforward.
 The comparison is affected by instrument resolution, data reduction, and, in particular, the analytical model used to interpret the experimental data. 
 Conventional approaches fit simplified models to both the experiment and the simulation and compare the resulting parameters, but these models can hide or misrepresent the very differences we want to find.
