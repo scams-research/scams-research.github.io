@@ -10,7 +10,7 @@ Currently, our work is focused on two (interlocking) areas:
 
 Neutron scattering is an excellent tool for studying the structure and dynamics of molecular systems, probing the same length- and time-scales as molecular dynamics simulation.
 This makes it ideally suited to testing the force fields that drive simulations, whether classical potential models or machine-learned force fields.
-The scattering can be calculated directly from a simulated trajectory by a Fourier transform, and we have developed methods to propagate the uncertainty in the simulation through this calculation,[^1] available in the [fourierror](https://github.com/scams-research/fourierror) package.
+The scattering can be calculated directly from a simulated trajectory by a Fourier transform, and we have developed methods to propagate the uncertainty in the simulation through this calculation,[^1] available in the [fourierror](https://scams-research.github.io/fourierror) package.
 
 However, a rigorous comparison is complicated by instrument resolution, data reduction, and, in particular, the simplified analytical models conventionally used to interpret the data, which can hide the very differences we want to find.
 We develop methodologies that compare simulation and experiment directly and quantitatively; for example, using simulation to inform the Bayesian analysis of quasi-elastic neutron scattering recovers information about molecular motion that is lost with traditional fitting.[^2]
@@ -32,7 +32,7 @@ The aim is for neutron scattering to become a quantitative benchmark for force f
 A molecular simulation produces an enormous amount of data, but extracting a physical observable, and an honest estimate of its uncertainty, from that data requires careful analysis.
 Many common analysis protocols are either statistically inefficient or quietly introduce errors, and we draw on ideas from maths and statistics, such as Bayesian regression, model selection, and directional statistics, to improve them.
 
-For example, we developed a physics-informed statistical model for the mean-squared displacement that gives near-optimal estimates of the diffusion coefficient, with accurate uncertainties, from a single simulation,[^3] implemented in the open-source package [kinisi](https://github.com/bjmorgan/kinisi).[^4]
+For example, we developed a physics-informed statistical model for the mean-squared displacement that gives near-optimal estimates of the diffusion coefficient, with accurate uncertainties, from a single simulation,[^3] implemented in the open-source package [kinisi](https://kinisi-dev.github.io/kinisi/).[^4]
 We have since shown that this uncertainty depends on the analysis protocol, not just the simulation data.[^5]
 For molecules, even computing the centre of mass in a periodic simulation cell is surprisingly subtle, and we have compared approaches, including the intrinsic mean from directional statistics, to establish how it can be done accurately.[^6]
 Together, this work underpins our validation of simulations, as a comparison with experiment is only meaningful if the uncertainty on the simulated quantity is known.
